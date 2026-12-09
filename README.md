@@ -2,7 +2,7 @@
 
 ## Task Overview
 
-This project focuses on analyzing sales data to identify business insights, calculate key performance indicators (KPIs), and understand customer purchasing behavior through RFM analysis.
+This task focuses on analyzing sales data to identify business insights, calculate key performance indicators (KPIs), and understand customer purchasing behavior through RFM analysis.
 
 ## Objectives
 
